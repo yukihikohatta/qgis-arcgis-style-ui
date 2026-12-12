@@ -1,0 +1,12 @@
+@frame: #f0f0f0
+@pane: #ffffff
+@border: #c5c5c5
+@titletop: #eef3fa
+@titlebottom: #d5e1f2
+@titleborder: #a7b8d1
+@hover: #e5f3ff
+@hoverborder: #cce8ff
+@pressed: #cce8ff
+@pressedborder: #99d1ff
+@select: #3399ff
+@text: #000000

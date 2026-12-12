@@ -1,0 +1,134 @@
+/* ArcMap 10.x-like classic theme: grey frame, gradient toolbars, blue-grey window title bars */
+
+QMainWindow
+{
+    background-color: @frame;
+}
+
+QMainWindow::separator
+{
+    background-color: @frame;
+    width: 5px;
+    height: 5px;
+}
+
+QMenuBar
+{
+    background-color: @frame;
+    color: @text;
+}
+
+QMenuBar::item
+{
+    background: transparent;
+    padding: 3px 8px;
+}
+
+QMenuBar::item:selected, QMenuBar::item:pressed
+{
+    background-color: @hover;
+    border: 1px solid @hoverborder;
+}
+
+/* ---------- Toolbars ---------- */
+QToolBar
+{
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #fcfcfc, stop:1 #e6e6e6);
+    border: 1px solid @border;
+    spacing: 1px;
+    padding: 1px;
+}
+
+QToolButton
+{
+    border: 1px solid transparent;
+    padding: 2px;
+    color: @text;
+}
+
+QToolButton:hover
+{
+    background-color: @hover;
+    border: 1px solid @hoverborder;
+}
+
+QToolButton:checked, QToolButton:pressed
+{
+    background-color: @pressed;
+    border: 1px solid @pressedborder;
+}
+
+QToolButton#ArcMapMenuButton
+{
+    padding: 2px 6px;
+}
+
+/* ---------- Docked windows (Table Of Contents, Catalog, ArcToolbox) ---------- */
+QDockWidget
+{
+    color: @text;
+}
+
+QDockWidget::title
+{
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 @titletop, stop:1 @titlebottom);
+    border: 1px solid @titleborder;
+    padding: 3px 6px;
+    text-align: left;
+}
+
+QDockWidget > QWidget
+{
+    background-color: @pane;
+}
+
+/* Side tabs, like ArcMap's auto-hide window tabs */
+QTabBar::tab
+{
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 @titletop, stop:1 @titlebottom);
+    border: 1px solid @titleborder;
+    color: @text;
+    padding: 6px 4px;
+}
+
+QTabBar::tab:selected
+{
+    background: @pane;
+}
+
+QTabBar::tab:hover:!selected
+{
+    background: @hover;
+}
+
+/* ---------- Trees / tables ---------- */
+QTreeView, QListView, QTableView
+{
+    background-color: @pane;
+    color: @text;
+    selection-background-color: @select;
+    selection-color: #ffffff;
+}
+
+QTreeView::item:selected, QListView::item:selected
+{
+    background-color: @select;
+    color: #ffffff;
+}
+
+QHeaderView::section
+{
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #fcfcfc, stop:1 #e6e6e6);
+    color: @text;
+    border: none;
+    border-right: 1px solid @border;
+    border-bottom: 1px solid @border;
+    padding: 3px;
+}
+
+/* ---------- Status bar ---------- */
+QStatusBar
+{
+    background-color: @frame;
+    border-top: 1px solid @border;
+}
