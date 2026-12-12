@@ -8,6 +8,6 @@ about=Replaces the QGIS menu bar with ArcMap's menus (File, Edit, View, Bookmark
 version=1.0
 author=yukihikohatta
 email=281943744+yukihikohatta@users.noreply.github.com
-repository=https://github.com/yukihikohatta/qgis-arcpro-ui
+repository=https://github.com/yukihikohatta/qgis-arcgis-style-ui
 category=Plugins
 experimental=False
