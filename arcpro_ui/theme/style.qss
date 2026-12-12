@@ -1,0 +1,305 @@
+/* ArcGIS Pro-like light theme for QGIS: light frame, white panes, blue accent */
+
+QMainWindow, QMainWindow::separator
+{
+    background-color: @frame;
+}
+
+QMainWindow::separator
+{
+    width: 4px;
+    height: 4px;
+}
+
+QMainWindow::separator:hover
+{
+    background-color: @accent;
+}
+
+/* ---------- Menu bar ---------- */
+QMenuBar
+{
+    background-color: @pane;
+    color: @text;
+    border-bottom: 1px solid @border;
+}
+
+QMenuBar::item
+{
+    background: transparent;
+    padding: 4px 10px;
+}
+
+QMenuBar::item:selected, QMenuBar::item:pressed
+{
+    background: @accentlight;
+    color: @text;
+}
+
+QMenu
+{
+    background-color: @pane;
+    color: @text;
+    border: 1px solid @border;
+}
+
+QMenu::item:selected
+{
+    background-color: @accentlight;
+    color: @text;
+}
+
+QMenu::separator
+{
+    height: 1px;
+    background: @border;
+    margin: 3px 6px;
+}
+
+/* ---------- Toolbars ---------- */
+QToolBar
+{
+    background-color: @pane;
+    border: none;
+    spacing: 2px;
+}
+
+QToolButton
+{
+    border: 1px solid transparent;
+    border-radius: 0px;
+    padding: 2px;
+    color: @text;
+}
+
+QToolButton:hover
+{
+    background-color: @accentlight;
+    border: 1px solid @accentlight;
+}
+
+QToolButton:checked, QToolButton:pressed
+{
+    background-color: #cde6f7;
+    border: 1px solid @accent;
+}
+
+/* ---------- Dock panes (Contents, Catalog, Geoprocessing ...) ---------- */
+QDockWidget
+{
+    color: @text;
+}
+
+QDockWidget::title
+{
+    background-color: @pane;
+    color: @text;
+    text-align: left;
+    padding: 6px 8px;
+    border-bottom: 1px solid @border;
+    font-weight: bold;
+}
+
+QDockWidget > QWidget
+{
+    background-color: @pane;
+}
+
+/* Tabs used when panes are stacked (Pro shows them at the bottom of a pane group) */
+QTabBar::tab
+{
+    background-color: @panealt;
+    color: @text;
+    border: 1px solid @border;
+    padding: 4px 10px;
+    margin-right: -1px;
+}
+
+QTabBar::tab:selected
+{
+    background-color: @pane;
+    color: @accent;
+    border-top: 2px solid @accent;
+}
+
+QTabBar::tab:hover:!selected
+{
+    background-color: @accentlight;
+}
+
+/* ---------- Trees / tables ---------- */
+QTreeView, QListView, QTableView
+{
+    background-color: @pane;
+    alternate-background-color: @panealt;
+    color: @text;
+    border: none;
+    selection-background-color: @accentlight;
+    selection-color: @text;
+}
+
+QTreeView::item:hover, QListView::item:hover
+{
+    background-color: #f0f7fc;
+}
+
+QTreeView::item:selected, QListView::item:selected, QTableView::item:selected
+{
+    background-color: @accentlight;
+    color: @text;
+}
+
+QHeaderView::section
+{
+    background-color: @panealt;
+    color: @text;
+    border: none;
+    border-right: 1px solid @border;
+    border-bottom: 1px solid @border;
+    padding: 4px;
+}
+
+/* ---------- Inputs and buttons ---------- */
+QLineEdit, QComboBox, QAbstractSpinBox
+{
+    border: 1px solid @border;
+    background-color: @pane;
+    color: @text;
+    padding: 2px 4px;
+    selection-background-color: @accent;
+}
+
+QLineEdit:focus, QComboBox:focus, QAbstractSpinBox:focus
+{
+    border: 1px solid @accent;
+}
+
+QPushButton
+{
+    background-color: @pane;
+    color: @text;
+    border: 1px solid @border;
+    padding: 4px 14px;
+}
+
+QPushButton:hover
+{
+    border-color: @accent;
+    background-color: @accentlight;
+}
+
+QPushButton:default
+{
+    background-color: @accent;
+    color: #ffffff;
+    border-color: @accent;
+}
+
+QPushButton:default:hover
+{
+    background-color: @accenthover;
+}
+
+QPushButton:disabled
+{
+    color: #a0a0a0;
+}
+
+/* ---------- Status bar ---------- */
+QStatusBar
+{
+    background-color: @pane;
+    color: @text;
+    border-top: 1px solid @border;
+}
+
+QStatusBar QLineEdit, QStatusBar QComboBox
+{
+    background-color: @pane;
+}
+
+/* ---------- Ribbon (built by the arcpro_ui plugin) ---------- */
+QToolBar#ArcProRibbonBar
+{
+    background-color: @pane;
+    border-bottom: 1px solid @border;
+    padding: 0px;
+}
+
+QTabWidget#ArcProRibbon::pane
+{
+    background-color: @pane;
+    border: none;
+    border-top: 1px solid @border;
+}
+
+QTabWidget#ArcProRibbon > QTabBar::tab
+{
+    background: transparent;
+    color: @text;
+    border: none;
+    padding: 6px 14px;
+    margin: 0px;
+}
+
+QTabWidget#ArcProRibbon > QTabBar::tab:selected
+{
+    color: @accent;
+    border: none;
+    border-bottom: 3px solid @accent;
+}
+
+QTabWidget#ArcProRibbon > QTabBar::tab:hover:!selected
+{
+    background-color: @accentlight;
+}
+
+QToolButton#ArcProProjectTab
+{
+    background-color: @accent;
+    color: #ffffff;
+    border: none;
+    padding: 6px 16px;
+    font-weight: bold;
+}
+
+QToolButton#ArcProProjectTab:hover
+{
+    background-color: @accenthover;
+}
+
+QToolButton#ArcProProjectTab::menu-indicator
+{
+    image: none;
+}
+
+QFrame#ArcProGroup
+{
+    background: transparent;
+    border: none;
+    border-right: 1px solid #e0e0e0;
+}
+
+QLabel#ArcProGroupLabel
+{
+    color: @textmuted;
+    font-size: 8pt;
+}
+
+QToolButton#ArcProLarge, QToolButton#ArcProSmall
+{
+    background: transparent;
+    border: 1px solid transparent;
+}
+
+QToolButton#ArcProLarge:hover, QToolButton#ArcProSmall:hover
+{
+    background-color: @accentlight;
+    border: 1px solid @accentlight;
+}
+
+QToolButton#ArcProLarge:checked, QToolButton#ArcProSmall:checked
+{
+    background-color: #cde6f7;
+    border: 1px solid @accent;
+}

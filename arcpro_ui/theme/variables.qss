@@ -1,0 +1,9 @@
+@accent: #007ac2
+@accenthover: #005e95
+@accentlight: #e2f1fb
+@frame: #eaeaea
+@pane: #ffffff
+@panealt: #f8f8f8
+@border: #cacaca
+@text: #323232
+@textmuted: #6a6a6a
